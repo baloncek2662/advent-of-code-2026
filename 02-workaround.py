@@ -5,8 +5,6 @@ Usage:
 uv run adventofcode run 02.py
 """
 
-from collections import Counter
-
 inp = """obbvb"""
 part1_asserts = [
     (inp, 16),

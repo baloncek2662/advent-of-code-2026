@@ -18,8 +18,8 @@
       "day": 2,
       "variant": "workaround",
       "status": "ok",
-      "part1": 5.9999999999999995e-05,
-      "part2": 8.098e-08,
+      "part1": 6e-05,
+      "part2": 0.0,
       "error": null,
       "measured": "2026-12-02",
       "python": "3.15.0",
@@ -34,6 +34,18 @@
       "part2": 0.00041,
       "error": null,
       "measured": "2026-12-02",
+      "python": "3.15.0",
+      "platform": "macOS arm64"
+    },
+    {
+      "file": "03.py",
+      "day": 3,
+      "variant": "",
+      "status": "ok",
+      "part1": 0.00524,
+      "part2": 0.3864,
+      "error": null,
+      "measured": "2026-12-03",
       "python": "3.15.0",
       "platform": "macOS arm64"
     }
