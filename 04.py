@@ -109,4 +109,4 @@ def part2(inp: str) -> str | int | None:
         else:
             return seq_len
 
-    return None
+    return len(barcode)
