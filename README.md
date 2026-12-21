@@ -9,6 +9,7 @@
 | 02 | ⭐⭐ | 0.06ms 🟢 | 0.41ms 🟢 | 0.47ms 🟢 | [02.py](02.py) · 2 versions |
 | 03 | ⭐⭐ | 5.24ms 🟢 | 386.40ms 🟡 | 391.64ms 🟡 | [03.py](03.py) |
 | 04 | ⭐⭐ | 2.15s 🔴 | 28.79ms 🟢 | 2.18s 🔴 | [04.py](04.py) |
+| 07 | ❌ | - | - | - | [07.py](07.py) |
 | **Total** | **8** ⭐ | 2.16s 🔴 | 415.71ms 🟡 | 2.57s 🔴 | |
 
 **Other versions**
@@ -20,5 +21,5 @@
 
 Legend: 🟢 < 100ms · 🟡 100ms - 1s · 🔴 > 1s · ⭐ part solved · ✏️ no answer yet · 🕑 not unlocked yet · ❌ error · ⏰ timed out (> 5 min)
 
-Measured with Python 3.15.0 on macOS arm64, last run 2026-12-07.
+Measured with Python 3.15.0 on macOS arm64, last run 2026-12-21.
 <!-- BENCHMARK_RESULTS_END -->
